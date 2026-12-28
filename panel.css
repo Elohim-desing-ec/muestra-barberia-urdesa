@@ -1,0 +1,34 @@
+.panel header { display: flex; justify-content: space-between; align-items: center; padding: .8rem var(--margen); background: #000; color: #fff; }
+.panel main { max-width: 1560px; margin: 0 auto; padding: 2.5rem var(--margen) 5rem; }
+.panel .marca img { width: 4.4rem; }
+.panel h2 { font-size: 1.9rem; }
+.panel .campo input { background: #fff; }
+#entrar { max-width: 22rem; margin: 4rem auto; }
+#entrar .boton { margin-top: 1.2rem; width: 100%; }
+#dentro { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); gap: 4rem; align-items: start; }
+#buscar { display: flex; gap: .7rem; align-items: end; }
+#buscar .campo { flex: 1; }
+#buscar .boton { padding-block: .8rem; }
+.mensaje { min-height: 1.6em; margin: .9rem 0; font-weight: 650; }
+.panel .carton { transform: none; box-shadow: none; }
+.botones { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: 1.2rem; }
+.titulo-clientes { margin: 3rem 0 1rem; }
+#alta .boton { margin-top: 1.1rem; }
+#clientes button { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; padding: .8rem 0; border-top: 1px solid #0003; text-align: left; }
+#clientes button:hover strong { text-decoration: underline; text-underline-offset: .25em; }
+#clientes strong { display: block; }
+#clientes span span { color: var(--tinta-2); }
+#clientes b { flex: none; font-variant-numeric: tabular-nums; }
+.dia { display: flex; gap: .7rem; align-items: end; }
+.dia .campo span::first-letter { text-transform: uppercase; }
+.dia .boton { background: #fff; font-size: 1.4rem; line-height: 1; padding: .85rem 1.1rem; }
+#agenda h3 { margin: 1.8rem 0 .4rem; }
+.cita { display: grid; grid-template-columns: 4.2rem 1fr auto; gap: .3rem 1rem; align-items: center; padding: .9rem 0; border-top: 1px solid #0003; }
+.cita > b { font-size: 1.25rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.cita strong { display: block; }
+.cita span { color: var(--tinta-2); }
+.cita .botones { margin: 0; justify-content: end; }
+.cita.cerrada { opacity: .72; }
+.aviso { color: #9a1c00; }
+@media (max-width: 1000px) { #dentro { grid-template-columns: minmax(0, 1fr); gap: 3rem; } }
+@media (max-width: 700px) { .cita { grid-template-columns: 4.2rem 1fr; } .cita .botones { grid-column: 1 / -1; justify-content: start; } }

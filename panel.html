@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" data-demo>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel de Chamos Barber</title>
+<link rel="icon" href="img/icono.png" type="image/png">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body class="panel">
+<header><a class="marca" href="./"><img src="img/logo.webp" width="771" height="763" alt="Chamos Barber"></a><a href="./">Ver la web</a></header>
+<main>
+  <form id="entrar" hidden>
+    <h2>Entra al panel</h2>
+    <label class="campo">Clave <input id="clave" type="password" autocomplete="current-password"></label>
+    <button class="boton boton-negro grande">Entrar</button>
+    <p class="aviso" id="aviso-clave" role="alert"></p>
+    <p class="pista" data-pista hidden>Es una demostración. La clave es DEMO2026.</p>
+  </form>
+  <div id="dentro" hidden>
+    <section>
+      <h2>Tarjeta de sellos</h2>
+      <form id="buscar"><label class="campo">Código o teléfono del cliente <input id="q" autocomplete="off"></label><button class="boton boton-negro">Buscar</button></form>
+      <p class="mensaje" id="m-tarjeta" role="status"></p>
+      <div id="ficha" hidden>
+        <div class="carton" id="carton"></div>
+        <div class="botones">
+          <button class="boton boton-negro" data-t="sellar">Poner sello</button>
+          <button class="boton boton-luz" data-t="canjear">Entregar premio</button>
+          <button class="enlace" data-t="quitar">Quitar último sello</button>
+          <button class="enlace" data-t="pin">Dar un PIN nuevo</button>
+        </div>
+      </div>
+      <h2 class="titulo-clientes">Clientes</h2>
+      <button type="button" class="boton boton-negro" id="abrir-alta" aria-expanded="false" aria-controls="alta">Agregar cliente</button>
+      <form id="alta" novalidate hidden>
+        <label class="campo">Nombre <input id="a-nombre" maxlength="60" autocomplete="off"></label>
+        <label class="campo">Celular <input id="a-telefono" type="tel" inputmode="tel" maxlength="20" autocomplete="off"></label>
+        <label class="campo">PIN de 4 números, lo elige el cliente <input id="a-pin" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+        <button class="boton boton-negro">Guardar cliente</button>
+      </form>
+      <p class="mensaje" id="m-clientes" role="status"></p>
+      <ul id="clientes"></ul>
+    </section>
+    <section>
+      <h2>Agenda</h2>
+      <div class="dia"><button class="boton" data-mover="-1" aria-label="Día anterior">‹</button><label class="campo"><span id="dia-texto"></span><input type="date" id="fecha"></label><button class="boton" data-mover="1" aria-label="Día siguiente">›</button></div>
+      <p class="mensaje" id="m-agenda" role="status"></p>
+      <div id="agenda"></div>
+    </section>
+  </div>
+</main>
+<script type="module" src="panel.js"></script>
+</body>
+</html>
